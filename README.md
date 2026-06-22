@@ -45,4 +45,4 @@ OUTPUTS
 Netflix maintains a diverse global content library, with Movies forming the majority of available titles. The analysis demonstrates how Python can be used to extract valuable insights from real-world datasets.
 
 MOHAMED AQEEL.K
-ASPIRING SOFTWARE DEVELOPER 
+ASPIRING DATA ANALYST
